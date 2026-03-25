@@ -1,0 +1,19 @@
+{
+  "name": "task-manager-cli",
+  "version": "1.0.0",
+  "description": "A simple command-line task manager with JSON storage",
+  "main": "index.js",
+  "bin": {
+    "task-manager": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["cli", "task", "manager", "productivity"],
+  "author": "aldos",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0"
+  }
+}
